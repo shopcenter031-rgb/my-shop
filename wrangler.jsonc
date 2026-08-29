@@ -1,0 +1,14 @@
+{
+  "name": "misty-haze-e030",
+  "compatibility_date": "2025-01-01",
+  "main": "_worker.js",
+  "assets": {
+    "directory": "./"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "SHOP_KV",
+      "id": "51160ecf56e74950a555c9a07bb5a35b"
+    }
+  ]
+}
